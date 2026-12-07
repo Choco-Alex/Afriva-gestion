@@ -10,6 +10,7 @@ import Clients from "./pages/clients/Clients";
 import Fournisseurs from "./pages/fournisseurs/Fournisseurs";
 import Finances from "./pages/finances/Finances";
 import Personnel from "./pages/personnel/Personnel";
+import Rapports from "./pages/rapports/Rapports";
 
 function App() {
   return (
@@ -26,6 +27,7 @@ function App() {
           <Route path="/fournisseurs" element={<Fournisseurs />} />
           <Route path="/finances" element={<Finances />} />
           <Route path="/personnel" element={<Personnel />} />
+          <Route path="/rapports" element={<Rapports />} />
           <Route path="/" element={<Navigate to="/dashboard" replace />} />
         </Route>
       </Routes>
